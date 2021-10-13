@@ -1,6 +1,6 @@
-** Currently public, can be moved to private area if preferred **
+**Currently public, can be moved to private area if preferred**
 
-## Useful links (some may require login):
+## Useful links (some may require login)
 [Slack](https://app.slack.com/client/T02FAK3KPQU/C02FAK3LD3N)
 
 [Weekly Meeting Notes](https://docs.google.com/document/d/1dRM3UsaPH7mGTboA5Td54lZnh_VRqVkZ3zjGLDxdH3E)
