@@ -9,6 +9,6 @@
 
 [Discord](https://discord.com/channels/889489576131960863/889489748941488188)
 
-[Book](https://perso.liris.cnrs.fr/angela.bonifati/pubs/book-Bonifati-et-al-18.pdf)
+[Bonifati Book](https://perso.liris.cnrs.fr/angela.bonifati/pubs/book-Bonifati-et-al-18.pdf)
 
 ## Academic Notes
