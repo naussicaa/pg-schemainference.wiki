@@ -1,5 +1,3 @@
-Welcome to the pg-schemainference wiki!
-
 
 **Currently public, can be moved to private area if preferred**
 
