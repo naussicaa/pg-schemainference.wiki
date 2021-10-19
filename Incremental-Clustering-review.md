@@ -1,6 +1,6 @@
 # Incremental clustering on linked data (2018)
 
-### Description
+## Description
 
 > clustering should not only be scalable to large volumes, but dynamic enough to deal with changing sources and incorporate new sources
 - existing approaches are mostly static
@@ -25,6 +25,8 @@ Their set-up is sensitive to the initial formation of the clusters.  We will not
 
 # Clustering Large Attributed Graphs: An Efficient Incremental Approach (2010)
 
+## Description
+
 > Existing graph clustering methods mainly focus on the topological structures, but ignore the vertex properties which are often heterogeneous
 
 - New graph clustering algo, SA-Cluster -> unified distance measure
@@ -39,15 +41,17 @@ Is the "graph" nature of this clustering irrelevant to us?  We don't currently u
 
 # Incremental Clustering and Dynamic Information Retrieval (2004)
 
+## Description
+
 Done in the context of document retrieval, so similarity metric may be close to ours.
 Do not concern themselves with the similarity metric, only note these are distance measures in high-dimensional space.
 
-##### Hierarchical Agglomerative clustering
+### Hierarchical Agglomerative clustering
 Computes treees of clusters; desirable to compute clusters in close to linear time
 - Assign the n input points to n distinct clusters
 - repeatedly merge pairs of clusters until number is sufficiently small
 
-#### Incremental clustering problem
+### Incremental clustering problem
 For each new point, either:
 - assign it to one of the current $k$ clusters; or
 - start a new cluster and merge two existing ones
