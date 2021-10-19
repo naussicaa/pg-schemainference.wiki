@@ -35,7 +35,7 @@ SA Cluster -> Structure + Attribute; augmentation - shared attribute values are 
 
 ## Reflection
 
-Is the "graph" nature of this clustering irrelevant to us?  We don't currently use  the vertices when doing the type inference.  But shouldn't we take it into account?
+Is the "graph" nature of this clustering irrelevant to us?  We don't currently use the edges when doing the type inference.  But shouldn't we take it into account?
 
 # Incremental Clustering and Dynamic Information Retrieval (2004)
 
