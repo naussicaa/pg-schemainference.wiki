@@ -46,12 +46,12 @@ Is the "graph" nature of this clustering irrelevant to us?  We don't currently u
 Done in the context of document retrieval, so similarity metric may be close to ours.
 Do not concern themselves with the similarity metric, only note these are distance measures in high-dimensional space.
 
-### Hierarchical Agglomerative clustering
+**Hierarchical Agglomerative clustering**
 Computes treees of clusters; desirable to compute clusters in close to linear time
 - Assign the n input points to n distinct clusters
 - repeatedly merge pairs of clusters until number is sufficiently small
 
-### Incremental clustering problem
+**Incremental clustering problem**
 For each new point, either:
 - assign it to one of the current $k$ clusters; or
 - start a new cluster and merge two existing ones
